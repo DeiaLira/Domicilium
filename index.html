@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Domicilium Home Care</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#5FAFB1", 
+                        "primary-dark": "#3E8587",
+                        "primary-light": "#E0F2F2",
+                        secondary: "#D96C75", 
+                        surface: "#FFFFFF",
+                        "surface-alt": "#F8FAFC",
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "sans-serif"],
+                        serif: ["Playfair Display", "serif"],
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                    }
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .glass-panel {
+                @apply bg-white/10 backdrop-blur-md border border-white/20 shadow-xl;
+            }
+            .glass-card {
+                @apply bg-white/70 backdrop-blur-lg border border-white/50 shadow-lg;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-600 antialiased bg-surface-alt selection:bg-primary selection:text-white">
+<nav class="fixed w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-slate-100">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-10 h-10 rounded-full bg-gradient-to-tr from-primary to-teal-300 flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+<img class="rounded" src="./logo_sem_nome.png" alt="" srcset="">
+</div>
+<span class="text-2xl font-serif font-bold text-slate-800 tracking-tight">Domicilium</span>
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#services">Serviços</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#about">Sobre</a>
+<a class="text-sm font-medium text-slate-600 hover:text-primary transition-colors" href="#team">Equipe</a>
+<a class="px-6 py-2.5 rounded-full bg-slate-900 text-white text-sm font-medium hover:bg-primary transition-colors shadow-lg shadow-slate-900/20 flex items-center gap-2" href="#contact">
+<span class="material-symbols-outlined text-lg">chat</span>
+                        Fale Conosco
+                    </a>
+</div>
+<button class="md:hidden p-2 text-slate-600">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<section class="relative min-h-[90vh] flex items-center justify-center overflow-hidden pt-20">
+<div class="absolute inset-0 z-0">
+<img alt="Cuidado Humanizado" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWuBbwIkR6q6AdeWuh_5P30WCdafmbKyuZb1yZPyC4-tsPlVrrqIWyhj0G48_7CldeoR1c3NzqslstK6xq08BvAVIRt7MkHVTa1PuROe5pBFakD1Vh884Tx96TOAlCtAD5HgZxeqduKPuCWDQoGP_4Zqhtn91gPpUFOnf8NsNPI1gR2aHQmurJWTlfJDUgqR2CGx74WFQaZrL29ZmKZoEQbEVavMdJCzsBit3v_A2fxsebCvTiEHWstlIcYKoFKZc90BH9HYt0cwb7"/>
+<div class="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full grid lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8 text-white">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 border border-primary/30 backdrop-blur-sm text-primary-light text-xs uppercase tracking-wider font-semibold">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+                    Excelência em Home Care
+                </div>
+<h1 class="text-5xl lg:text-7xl font-serif font-bold leading-tight">
+                    Cuidado que <br/>
+<span class="text-primary italic">conforta</span>, <br/>
+                    vida que segue.
+                </h1>
+<p class="text-lg text-slate-200 max-w-lg font-light leading-relaxed border-l-2 border-primary pl-4">
+                    "Curar quando possível; aliviar quando necessário; consolar sempre!!" — Levando a estrutura hospitalar para o calor do seu lar.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="px-8 py-4 bg-white text-slate-900 rounded-lg font-medium hover:bg-slate-100 transition-colors shadow-xl" href="#services">
+                        Nossos Serviços
+                    </a>
+<a class="px-8 py-4 bg-transparent border border-white/30 text-white rounded-lg font-medium hover:bg-white/10 transition-colors backdrop-blur-sm" href="#contact">
+                        Agendar Visita
+                    </a>
+</div>
+</div>
+<div class="hidden lg:block justify-self-end">
+<div class="glass-panel p-8 rounded-2xl max-w-sm w-full ">
+<div class="flex items-center gap-4 mb-6">
+<div class="p-3 bg-primary rounded-xl text-white">
+<span class="material-symbols-outlined text-3xl">medical_services</span>
+</div>
+<div>
+<h3 class="text-white font-serif text-xl">Atendimento</h3>
+<p class="text-primary-light text-sm">Humanizado e ágil</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-slate-200">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm">Suporte 24h disponível</span>
+</div>
+<div class="flex items-center gap-3 text-slate-200">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm">Equipe Multidisciplinar</span>
+</div>
+<div class="pt-4 border-t border-white/10 mt-4">
+<p class="text-xs text-slate-400 uppercase tracking-wide mb-2">Central de Atendimento</p>
+<p class="text-2xl font-bold text-white tracking-widest">(88) 99955-4809</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="relative z-20 -mt-8 px-4">
+<div class="max-w-6xl mx-auto bg-white rounded-2xl shadow-xl p-8 lg:p-12 border-b-4 border-primary">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-slate-100">
+<div class="p-4">
+<div class="text-4xl font-serif font-bold text-slate-900 mb-2">10+</div>
+<div class="text-sm text-slate-500 uppercase tracking-widest font-medium">Anos de Experiência</div>
+</div>
+<div class="p-4">
+<div class="text-4xl font-serif font-bold text-slate-900 mb-2">500+</div>
+<div class="text-sm text-slate-500 uppercase tracking-widest font-medium">Pacientes Atendidos</div>
+</div>
+<div class="p-4">
+<div class="text-4xl font-serif font-bold text-slate-900 mb-2">100%</div>
+<div class="text-sm text-slate-500 uppercase tracking-widest font-medium">Compromisso Ético</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-surface-alt relative overflow-hidden" id="about">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-primary/5 -skew-x-12 z-0"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1">
+<span class="text-primary font-bold tracking-widest text-sm uppercase mb-2 block">Nossa Filosofia</span>
+<h2 class="text-4xl lg:text-5xl font-serif font-bold text-slate-900 mb-6">Medicina de Deus, <br/> Cuidado dos Homens</h2>
+<p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                        Inspirados por São Rafael Arcanjo, a "Medicina de Deus", nossa missão transcende o técnico. Buscamos a cura do corpo, mas também o conforto da alma. Nossa equipe multidisciplinar atua como um extensão da família, provendo suporte integral no ambiente mais acolhedor que existe: o seu lar.
+                    </p>
+<div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 italic font-serif text-slate-700 relative">
+<span class="material-symbols-outlined absolute top-4 right-4 text-primary/20 text-4xl">format_quote</span>
+                        "Ficai conosco, ó arcanjo Rafael... Afastai para longe de nós as doenças do corpo, da alma e do espírito..."
+                        <div class="mt-4 text-xs font-bold text-primary uppercase not-italic">Oração a São Rafael</div>
+</div>
+<div class="mt-8 flex gap-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">home_work</span>
+</div>
+<span class="font-medium text-slate-800">Escritório Físico</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<span class="font-medium text-slate-800">Horário Comercial</span>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2 relative">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Escritório Domicilium" class="w-full h-[500px] object-cover hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYl3VzZEDjOcjt6wMEPCewtECUfovvHWsDWuL0jnFpjUfGZo70YAXVzCIF7qL48ftNHoFxVaxFpp6mRvgMW66DYnkl5Q_Bzofde5SKdD4F1r8Wst6ypAUPJWY3HAM4EYgWuCwSg-XQDRMJLRsKYSJJBDL-N9xeBpa9O7osuU1Z8_3vRzp36IQKGm7pWoQBuD2Bwv6Os7VFSI6O5AFpE6_nZ_xL_sGLd9slw3TdMK1X4kFcK-DmKq8CIOtOI2Cy_EDa126JTamA8g5i"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-900/60 to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<p class="font-serif text-2xl">Infraestrutura Completa</p>
+<p class="opacity-90">Localizado em Juazeiro do Norte - CE</p>
+</div>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-xl shadow-xl max-w-xs hidden md:block">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-3xl">favorite</span>
+<div>
+<h4 class="font-bold text-slate-900">Cuidado Humanizado</h4>
+<p class="text-sm text-slate-500 mt-1">Atendimento focado na dignidade e bem-estar do paciente.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white" id="services">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-20">
+<span class="text-primary font-bold tracking-widest text-sm uppercase">O Que Oferecemos</span>
+<h2 class="text-4xl font-serif font-bold text-slate-900 mt-3 mb-6">Nossos Serviços Especializados</h2>
+<div class="w-20 h-1 bg-primary mx-auto mb-6"></div>
+<p class="text-slate-600 text-lg">Soluções completas de saúde domiciliar, desenhadas para garantir a continuidade do tratamento com segurança e afeto.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group p-8 rounded-2xl bg-surface-alt hover:bg-white border border-slate-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">bed</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 mb-3 font-serif">Internação Domiciliar</h3>
+<p class="text-slate-500 leading-relaxed text-sm">Substituição da internação hospitalar com estrutura completa, monitoramento e equipe especializada no conforto do lar.</p>
+</div>
+<div class="group p-8 rounded-2xl bg-surface-alt hover:bg-white border border-slate-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">spa</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 mb-3 font-serif">Cuidados Paliativos</h3>
+<p class="text-slate-500 leading-relaxed text-sm">Foco na qualidade de vida, controle de sintomas e suporte emocional para pacientes e familiares em momentos delicados.</p>
+</div>
+<div class="group p-8 rounded-2xl bg-surface-alt hover:bg-white border border-slate-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">accessibility_new</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 mb-3 font-serif">Reabilitação</h3>
+<p class="text-slate-500 leading-relaxed text-sm">Fisioterapia e terapias integradas visando a recuperação da autonomia e funcionalidade do paciente.</p>
+</div>
+<div class="group p-8 rounded-2xl bg-surface-alt hover:bg-white border border-slate-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">healing</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 mb-3 font-serif">Pós-Cirúrgico</h3>
+<p class="text-slate-500 leading-relaxed text-sm">Acompanhamento rigoroso de feridas operatórias, medicação e evolução clínica para uma recuperação segura.</p>
+</div>
+<div class="group p-8 rounded-2xl bg-surface-alt hover:bg-white border border-slate-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">medical_mask</span>
+</div>
+<h3 class="text-xl font-bold text-slate-900 mb-3 font-serif">Gerenciamento de Feridas</h3>
+<p class="text-slate-500 leading-relaxed text-sm">Tratamento avançado de lesões, úlceras e estomias com técnicas e coberturas modernas de cicatrização.</p>
+</div>
+<div class="group p-8 rounded-2xl bg-gradient-to-br from-primary to-teal-600 text-white shadow-xl flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-5xl mb-4 text-white/90">volunteer_activism</span>
+<h3 class="text-xl font-bold mb-2 font-serif">Precisa de ajuda?</h3>
+<p class="text-white/80 text-sm mb-6">Fale com nossa equipe agora mesmo e tire suas dúvidas.</p>
+<a class="px-6 py-2 bg-white text-primary rounded-full font-bold text-sm hover:bg-slate-100 transition-colors w-full" href="#contact">Contactar Agora</a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-slate-50 border-t border-slate-200" id="team">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<span class="text-primary font-bold tracking-widest text-sm uppercase">Nossos Profissionais</span>
+<h2 class="text-4xl font-serif font-bold text-slate-900 mt-2">Corpo Clínico &amp; Técnico</h2>
+</div>
+<p class="max-w-md text-slate-500">Uma equipe multidisciplinar selecionada pelo rigor técnico e pela capacidade de amar ao próximo.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8 mb-16">
+<div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Patrícia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOoFwbtnwiRNxGka-1aCOwSMP7FN4DzOdB7V3iemfne03neYVkNgvD3auHATcR9hd64zsaoZjtBggThxc5ZdbNUg0n-svBngcmBl0rAYhIQV-17JNQldPb_S2tPqAltvxPMVw-vsULTuU5y65-Hvwe1-RZpQVmahrn7gGYCs8oShz73GV51nm2kYrvoHEVk_ObpzzMO3wO9erEPSNpgKc_y6HzyjmXOO7mUK1Yp7Sy1usTqvo7o7xzOzs1PVCkWoUBGg292KDsm2fG"/>
+<div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-slate-900/80 to-transparent p-6 pt-12">
+<p class="text-white font-serif font-bold text-xl">Dra. Patrícia</p>
+<p class="text-primary-light text-sm">Responsável Médica</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Carolynna" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCISeAgw7HDXbEJ22kRJbq2x_1x8OPxFiViJJylGkG9iSlAgo_5kelRlpGYx8rjt7qJLDZz1kaxb5s9Xa4Zzhc9n3kvQbBRbE_noagcu8ToZWzAS52qcSvukER3CBx61Z13yOpGzc1Fz58qOI4il_XWtttouyD6nrQYAO-Z_q-gazwMYvqnDrLA4Dlxc1HNreU015z6CN_x3dRPxGxOMT2MfGHX3JKCRtFCh3ov_vS_SSKRB3Z58E6o1kKAgJuGweXIjX1pD28G7pr7"/>
+<div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-slate-900/80 to-transparent p-6 pt-12">
+<p class="text-white font-serif font-bold text-xl">Enf. Carolynna</p>
+<p class="text-primary-light text-sm">Responsável de Enfermagem</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 group">
+<div class="relative h-64 overflow-hidden">
+<img alt="Keylane" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 object-top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX-BrPfaeuYoJoSEja5XJNGo95atvEBuKm2nGjn05IIYaXh7JheLvCOaVJ9eS55H-9fQTyttDsKi47WZ3kaBdrLrzJ51p_vGGGn-gCX3uN-VQfxOgTNwOvgxmcg_euQPsFHijjz0LVs7HbhBRP5Hpxjoi4UPxJvR-tZOX4ChCOQXcEAtJvOHuyuqR16ar0f7aUqLSePqRfQ6GbRZiQ6KVanQQecHiYHTKrnYi5dxVSPA7Z1jA97BnVbWiIa6QJ2j3zTjJVEv9aKUTd"/>
+<div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-slate-900/80 to-transparent p-6 pt-12">
+<p class="text-white font-serif font-bold text-xl">Farm. Keylane</p>
+<p class="text-primary-light text-sm">Responsável Farmacêutica</p>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="p-6 bg-white border border-slate-100 rounded-lg text-center hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary mb-3">stethoscope</span>
+<h4 class="font-bold text-slate-800 text-sm">Enfermagem</h4>
+<p class="text-xs text-slate-500 mt-1">Cristiana, Eduardo, Jennifer</p>
+</div>
+<div class="p-6 bg-white border border-slate-100 rounded-lg text-center hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary mb-3">fitness_center</span>
+<h4 class="font-bold text-slate-800 text-sm">Fisioterapia</h4>
+<p class="text-xs text-slate-500 mt-1">Artur, Daniele, Samily</p>
+</div>
+<div class="p-6 bg-white border border-slate-100 rounded-lg text-center hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary mb-3">nutrition</span>
+<h4 class="font-bold text-slate-800 text-sm">Nutrição &amp; Fono</h4>
+<p class="text-xs text-slate-500 mt-1">Aline, Juliana, Saara</p>
+</div>
+<div class="p-6 bg-white border border-slate-100 rounded-lg text-center hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-3xl text-primary mb-3">psychology</span>
+<h4 class="font-bold text-slate-800 text-sm">Psicossocial</h4>
+<p class="text-xs text-slate-500 mt-1">Rebeca, Joyce</p>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-slate-900 text-slate-300 py-16" id="contact">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+<div class="lg:col-span-1">
+<a class="flex items-center gap-2 text-white font-serif font-bold text-2xl mb-6" href="#">
+<span class="material-symbols-outlined text-primary">local_hospital</span>
+                        Domicilium
+                    </a>
+<p class="text-sm leading-relaxed text-slate-400 mb-6">
+                        Cuidado profissional e humanizado no conforto do seu lar. Especialistas dedicados à sua saúde e bem-estar.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="font-bold text-xs">IG</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#">
+<span class="font-bold text-xs">WA</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">Contato</h4>
+<ul class="space-y-4 text-sm">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">call</span>
+<span>(88) 99955-4809</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">call</span>
+<span>(88) 99955-4744</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">mail</span>
+<span>domicilium.home.care</span>
+</li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">Endereço</h4>
+<div class="flex items-start gap-3 text-sm mb-4">
+<span class="material-symbols-outlined text-primary text-lg mt-0.5">location_on</span>
+<span>Rua Clóvis Beviláqua, 198<br/>Centro - Juazeiro do Norte - CE</span>
+</div>
+</div>
+<div class="lg:col-span-1">
+<div class="rounded-lg overflow-hidden h-32 relative group cursor-pointer border border-slate-700">
+<img alt="Mapa" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-opacity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYl3VzZEDjOcjt6wMEPCewtECUfovvHWsDWuL0jnFpjUfGZo70YAXVzCIF7qL48ftNHoFxVaxFpp6mRvgMW66DYnkl5Q_Bzofde5SKdD4F1r8Wst6ypAUPJWY3HAM4EYgWuCwSg-XQDRMJLRsKYSJJBDL-N9xeBpa9O7osuU1Z8_3vRzp36IQKGm7pWoQBuD2Bwv6Os7VFSI6O5AFpE6_nZ_xL_sGLd9slw3TdMK1X4kFcK-DmKq8CIOtOI2Cy_EDa126JTamA8g5i"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="px-3 py-1 bg-black/60 backdrop-blur-sm rounded text-xs text-white font-bold group-hover:bg-primary transition-colors">Ver Mapa</span>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500">
+<p>© 2023 Domicilium Home Care. Todos os direitos reservados.</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="hover:text-white transition-colors" href="#">Privacidade</a>
+<a class="hover:text-white transition-colors" href="#">Termos</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
